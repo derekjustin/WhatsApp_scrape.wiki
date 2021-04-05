@@ -9,4 +9,5 @@ The group_tools entry point is a Command Line Interface (CLI) that allows the us
 ## **FUNCTIONS:**
 
 * join_group: (Used to join a single group with WhatsApp URL invite link.)
+
 The join_group function will first ask the user for a valid WhatsApp URL invite link to be entered into the command line. Once the user enters the link the function will then open the Chrome Browser and navigate to the provided URL. The join_group function will then navigate the WhatsApp Web browser confirmation screens and return a success/failure message to the command line. 
