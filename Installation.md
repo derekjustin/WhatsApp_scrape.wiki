@@ -108,6 +108,11 @@ _On Desktop Computer_
 ![](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/Screen%20Shot%202021-04-07%20at%2010.14.49%20AM.png)
 
 You are now ready to use the WhatsApp_scape application!
+Enter one of the CLI commands below to run the application
+`scrape_tools`
+`group_tools`
+`whats_scrape_GUI`
+`deactivate`
 
 
 
