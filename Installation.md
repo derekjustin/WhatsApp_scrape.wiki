@@ -109,9 +109,13 @@ _On Desktop Computer_
 
 You are now ready to use the WhatsApp_scape application!
 Enter one of the CLI commands below to run the application
+
 `scrape_tools`
+
 `group_tools`
+
 `whats_scrape_GUI`
+
 `deactivate`
 
 
