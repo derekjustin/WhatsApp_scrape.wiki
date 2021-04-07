@@ -1,6 +1,4 @@
-# **INSTALLATION**
-
-There are multiple dependencies that are required to utilize the current WhatsApp_scrape projects software.
+There are multiple requirements that are required to utilize the current WhatsApp_scrape projects software.
 
 **Required Hardware**
 1) A Laptop or Desktop Computer with either MacOS or Ubuntu
