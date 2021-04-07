@@ -91,10 +91,23 @@ _On Desktop Computer_
 
 2. Open Terminal 
    * Go to the WhatsApp_scrape-main folder by typing the command 
+
      `cd ~/Desktop/WhatsApp_scrape-main`
 
+   * Execute initial install shell script (This will create a python virtual environment to run the application)
+
+     `sh install.sh`
+
+![](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/Screen%20Shot%202021-04-07%20at%2010.02.50%20AM.png)
 
 
+   * Ensure the Google Chrome Browser is closed!
+   * Copy and paste `source activate;sh run.sh` into the terminal
+       * This will enter the python virtual environment, install needed dependencies, and open the CLI prompt for the application 
+
+![](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/Screen%20Shot%202021-04-07%20at%2010.02.50%20AM.png)
+
+You are now ready to use the WhatsApp_scape application!
 
 
 
