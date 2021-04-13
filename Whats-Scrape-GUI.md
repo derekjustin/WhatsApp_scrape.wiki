@@ -36,8 +36,15 @@ The whats_scrape_GUI entry point is a graphic user interface (GUI) that allows t
 
 * **_Save All Groups Data:_** (Use to retrieve and process raw html data for all WhatsApp groups a users account is associated with.)
 
-
   **(THIS ENTIRE PROCESS IS AUTOMATED PLEASE WAIT FOR COMPLETION SCREEN BEFORE STARTING ANOTHER PROCESS)** The "Save All Groups Data" button will automatically retrieve a list of all the groups a users WhatsApp Web account is associated with. The "Save All Groups Data" function will then automatically navigate the Chrome browser to the users WhatsApp Web account and begin cycling through all the groups a users account is associated with. Each time a new group is cycled the Chrome browser will request the html associated with the group for rendering. The "Save All Groups Data" function will retrieve the raw html for each group and save it to the _'/scrape/group_files/raw_html_files'_ directory; named by the timestamp followed by the group name. Once all associated groups have been cycled the "Save All Groups Data" function will then check to see if the html for each group was saved successfully and will remove any old raw html files associated with each group. Finally the "Save All Groups Data" function will then parse each groups new raw html files for message data and save the parsed data to a pandas pickle file within the _'/scrape/group_files/processed_html_pickles'_ directory.
+
+![all_groups_data_1](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_all_groups_data_1.png)
+
+![all_groups_data_2](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_all_groups_data_2.png)
+
+![all_groups_data_3](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_all_groups_data_3.png)
+
+***
 
 * **_single_group_data:_** (Use to retrieve and process raw html data for a single WhatsApp group.)
 
