@@ -58,8 +58,14 @@ The whats_scrape_GUI entry point is a graphic user interface (GUI) that allows t
 
 ***
 
-* **_print_groups:_** (Use to print a list of all the groups a user account is associated with to the console.)
+* **_Print Groups:_** (Use to print a list of all the groups a user account is associated with to screen.)
 
-  The print_groups function will navigate the Chrome browser to a users WhatsApp Web account and automatically generate a list of all the groups a users account is associated with. Once the group list is complete the print_groups function will then print all the groups a users account is associated with to the command line.
+  The "Print Groups" button will navigate the Chrome browser to a users WhatsApp Web account and automatically generate a list of all the groups a users account is associated with. Once the group list is complete the "Print Groups" function will then print all the groups a users account is associated with to a pop up screen.
 
-* **_back:_** Use the back keyword to return to the main WhatsApp_scrape application menu.
+![print_groups_1](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_print_groups_1.png)
+
+![print_groups_2](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_print_groups_2.png)
+
+***
+
+* **_Back:_** Use the Back button to return to the main WhatsApp_scrape application menu.
