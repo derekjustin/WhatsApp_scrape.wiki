@@ -2,15 +2,15 @@
 
 ## **OVERVIEW:**
 
-The group_tools entry point is a Command Line Interface (CLI) that allows the user to run the application within a terminal. If you intend to host the application on a remote server this is the entry point recommended for use. Using the functionality of the group_tools CLI a user can join single/multiple groups in a single command, retrieve a list of all the groups associated with a specified account, and retrieve messages associated with a single/multiple groups. 
+The whats_scrape_GUI entry point is a graphic user interface (GUI) that allows the user to run the application using screens and the mouse. If you are running the application on a screen-less server please use the Group Tools CLI instead. If you are running the application on your desktop machine with a screen you can use either the GUI or the CLI. Using the functionality of the whats_scrape_GUI a user can join single/multiple groups through navigating the GUI and providing information when prompted, retrieve a list of all the groups associated with a specified account, and retrieve messages associated with a single/multiple groups. 
 
 ***
 
-## **FUNCTIONS:**
+## **BUTTONS:**
 
-* **_join_group:_** (Use to join a single group with WhatsApp URL invite link.)
+* **_Join Group:_** (Use to join a single group with WhatsApp URL invite link.)
 
-  The join_group function will first ask the user for a valid WhatsApp URL invite link to be entered into the command line. Once the user enters the link the function will then open the Chrome Browser and navigate to the provided URL. The join_group function will then navigate the WhatsApp Web browser confirmation screens and return a success/failure message to the command line.
+  The "Join Group" button will first ask the user for a valid WhatsApp URL invite link to be entered into the text box. Once the user enters the link the "Join Group" function will then open the Chrome Browser and navigate to the provided URL. The "Join Group" function will then navigate the WhatsApp Web browser confirmation screens and return a success/failure message in a pop-up screen.
 
 * **_join_multiple_groups:_** (Use to join multiple WhatsApp groups by providing a file containing a single group link per line.)
 
