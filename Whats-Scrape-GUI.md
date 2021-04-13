@@ -50,6 +50,14 @@ The whats_scrape_GUI entry point is a graphic user interface (GUI) that allows t
 
   The "Save Single Group Data" button will first prompt the user to provide the name of a WhatsApp group their account has already joined. When providing a group name, please make sure that all special characters/emojis have been accounted for and the provided group name matches the WhatsApp group name exactly. Once a valid group name has been provided the "Save Single Group Data" function will then automatically navigate the Chrome browser to the users WhatsApp Web account and click on the provided group element. The "Save Single Group Data" function will then retrieve the raw_html from the browser and save it to the _'/scrape/group_files/raw_html_files'_ directory; named by the timestamp followed by the group name. The "Save Single Group Data" function will then check if the groups raw html was saved successfully and remove any old raw html files associated with the group name. Finally the "Save Single Group Data" function will then parse the new raw html file for message data and save it in a pandas pickle file within the _'/scrape/group_files/processed_html_pickles'_ directory.
 
+![single_group_data_1](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_single_group_data_1.png)
+
+![single_group_data_2](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_single_group_data_2.png)
+
+![single_group_data_3](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_single_group_data_3.png)
+
+***
+
 * **_print_groups:_** (Use to print a list of all the groups a user account is associated with to the console.)
 
   The print_groups function will navigate the Chrome browser to a users WhatsApp Web account and automatically generate a list of all the groups a users account is associated with. Once the group list is complete the print_groups function will then print all the groups a users account is associated with to the command line.
