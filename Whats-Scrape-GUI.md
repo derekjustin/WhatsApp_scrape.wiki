@@ -12,7 +12,11 @@ The whats_scrape_GUI entry point is a graphic user interface (GUI) that allows t
 
   The "Join Group" button will first ask the user for a valid WhatsApp URL invite link to be entered into the text box. Once the user enters the link the "Join Group" function will then open the Chrome Browser and navigate to the provided URL. The "Join Group" function will then navigate the WhatsApp Web browser confirmation screens and return a success/failure message in a pop-up screen.
 
+![join_group_1](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_join_group_1.png)
 
+![join_group_2](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_join_group_2.png)
+
+![join_group_3](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_join_group_3.png)
 
 * **_join_multiple_groups:_** (Use to join multiple WhatsApp groups by providing a file containing a single group link per line.)
 
