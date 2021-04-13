@@ -18,9 +18,9 @@ The whats_scrape_GUI entry point is a graphic user interface (GUI) that allows t
 
 ![join_group_3](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_join_group_3.png)
 
-* **_join_multiple_groups:_** (Use to join multiple WhatsApp groups by providing a file containing a single group link per line.)
+* **_Join Multiple Groups:_** (Use to join multiple WhatsApp groups by providing a file containing a single group link per line.)
 
-  The join_multiple_groups function will first prompt the user to provide the name of a file within the _'scrape/group_files/groups_to_join'_ directory. The provided file must contain WhatsApp URL group invite links formatted with a single link per line. The function will then read in the file and navigate the WhatsApp Web prompts to join a group. Each link within the provided file will be attempted and any failed links will be written into a file residing in the _'scrape/group_files/groups_failed'_ directory. The created file containing failed groups will have the same name as the original provided file. To retry any failed group links the user can simply rename and copy the failed link file to the _'scrape/group_files/groups_to_join'_ directory and re-run the join_multiple_groups function providing the renamed file. 
+  The "Join Multiple Groups" button will first prompt the user to provide the name of a file within the _'scrape/group_files/groups_to_join'_ directory. The provided file must contain WhatsApp URL group invite links formatted with a single link per line (SEE SAMPLE FILE BELOW). The function will then read in the file and navigate the WhatsApp Web prompts to join a group. Each link within the provided file will be attempted and any failed links will be written into a file residing in the _'scrape/group_files/groups_failed'_ directory. The created file containing failed groups will have the same name as the original provided file. The "Join Multiple Groups" function will also print any failed groups to a success/fail window. To retry any failed group links the user can simply rename and copy the failed link file to the _'scrape/group_files/groups_to_join'_ directory and re-run the "Join Multiple Groups" function providing the renamed file when prompted. 
 
 * **_single_group_data:_** (Use to retrieve and process raw html data for a single WhatsApp group.)
 
