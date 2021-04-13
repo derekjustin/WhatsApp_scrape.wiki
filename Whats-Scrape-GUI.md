@@ -18,7 +18,7 @@ The whats_scrape_GUI entry point is a graphic user interface (GUI) that allows t
 
 ![join_group_3](https://github.com/derekjustin/WhatsApp_scrape/blob/main/wiki/gui_join_group_3.png)
 
-
+***
 
 * **_Join Multiple Groups:_** (Use to join multiple WhatsApp groups by providing a file containing a single group link per line.)
 
