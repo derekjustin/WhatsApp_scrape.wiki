@@ -1,4 +1,4 @@
-# **GROUP TOOLS CLI**
+# **WHATS SCRAPE GUI**
 
 ## **OVERVIEW:**
 
