@@ -11,3 +11,4 @@ Currently the WhatsApp_scrape application can run on both Mac OS and Linux throu
 1. [Installation](https://github.com/derekjustin/WhatsApp_scrape/wiki/Installation)
 2. [Group Tools CLI](https://github.com/derekjustin/WhatsApp_scrape/wiki/Group-Tools-CLI)
 3. [Whats Scrape GUI](https://github.com/derekjustin/WhatsApp_scrape/wiki/Whats-Scrape-GUI)
+4. [Future Expansion & Functional Ideas](https://github.com/derekjustin/WhatsApp_scrape/wiki/Future-Expansion-&-Functional-Ideas)
