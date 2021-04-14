@@ -1,1 +1,1 @@
-# **Future Expansion/Functional Ideas**
+# **FUTURE EXPANSION/FUNCTIONAL IDEAS**
